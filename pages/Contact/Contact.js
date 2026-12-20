@@ -67,7 +67,8 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 /* =====================================================
-   FORMULAIRE DE DEVIS -> WHATSAPP / E-MAIL
+   FORMULAIRE DE DEVIS -> E-MAIL (FormSubmit)
+   Les demandes arrivent sur comittravaux@gmail.com
 ===================================================== */
 
 (function () {
@@ -75,8 +76,17 @@ document.addEventListener("DOMContentLoaded", () => {
     const form = document.getElementById("devis-form");
     if (!form) return;
 
+    const ENDPOINT = "https://formsubmit.co/ajax/comittravaux@gmail.com";
     const errorBox = document.getElementById("devis-error");
+    const submitBtn = document.getElementById("devis-submit");
+    const success = document.getElementById("devis-success");
     const fields = ["nom", "tel", "ville", "domaine", "message"];
+    const defaultError = errorBox.textContent;
+
+    function showError(text) {
+        errorBox.textContent = text;
+        errorBox.hidden = false;
+    }
 
     function readForm() {
         let ok = true;
@@ -88,37 +98,46 @@ document.addEventListener("DOMContentLoaded", () => {
             if (!value) ok = false;
             data[name] = value;
         });
-        errorBox.hidden = ok;
+        if (!ok) showError(defaultError); else errorBox.hidden = true;
         return ok ? data : null;
     }
 
-    function buildText(d) {
-        return [
-            "Bonjour COMIT TRAVAUX, je souhaite un devis.",
-            "",
-            "Nom : " + d.nom,
-            "Téléphone : " + d.tel,
-            "Ville : " + d.ville,
-            "Domaine : " + d.domaine,
-            "",
-            "Projet : " + d.message
-        ].join("\n");
-    }
-
-    form.addEventListener("submit", (e) => {
+    form.addEventListener("submit", async (e) => {
         e.preventDefault();
+        if (form.elements._honey.value) return;
         const d = readForm();
         if (!d) return;
-        const number = (typeof WHATSAPP_NUMBER !== "undefined") ? WHATSAPP_NUMBER : "212660061737";
-        window.open("https://wa.me/" + number + "?text=" + encodeURIComponent(buildText(d)), "_blank", "noopener");
-    });
 
-    document.getElementById("devis-mail").addEventListener("click", () => {
-        const d = readForm();
-        if (!d) return;
-        window.location.href = "mailto:comittravaux@gmail.com?subject=" +
-            encodeURIComponent("Demande de devis - " + d.domaine) +
-            "&body=" + encodeURIComponent(buildText(d));
+        submitBtn.disabled = true;
+        submitBtn.firstChild.textContent = "Envoi en cours… ";
+
+        try {
+            const res = await fetch(ENDPOINT, {
+                method: "POST",
+                headers: { "Content-Type": "application/json", "Accept": "application/json" },
+                body: JSON.stringify({
+                    "Nom": d.nom,
+                    "Téléphone": d.tel,
+                    "Ville": d.ville,
+                    "Domaine": d.domaine,
+                    "Projet": d.message,
+                    _subject: "Nouvelle demande de devis - " + d.domaine + " - " + d.nom,
+                    _template: "table",
+                    _captcha: "false"
+                })
+            });
+            const out = await res.json().catch(() => ({}));
+            if (!res.ok || String(out.success) !== "true") throw new Error(out.message || "Erreur");
+
+            form.hidden = true;
+            success.hidden = false;
+            success.scrollIntoView({ behavior: "smooth", block: "center" });
+
+        } catch (err) {
+            showError("L’envoi n’a pas fonctionné. Réessayez, ou contactez-nous sur WhatsApp au 06 60 06 17 37.");
+            submitBtn.disabled = false;
+            submitBtn.firstChild.textContent = "Envoyer ma demande ";
+        }
     });
 
     form.addEventListener("input", (e) => {

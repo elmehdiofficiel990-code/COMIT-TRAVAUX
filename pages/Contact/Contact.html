@@ -253,8 +253,9 @@
                 <h2>Décrivez votre projet, nous vous répondons rapidement</h2>
 
                 <p>
-                    Remplissez ce formulaire : votre demande nous est envoyée
-                    directement sur WhatsApp. Le devis est gratuit et sans engagement.
+                    Remplissez ce formulaire et envoyez-le en un clic :
+                    notre équipe vous recontacte rapidement.
+                    Le devis est gratuit et sans engagement.
                 </p>
 
                 <ul class="devis-points">
@@ -305,17 +306,28 @@
                     Merci de remplir tous les champs marqués d’une *.
                 </p>
 
+                <!-- anti-spam (ne pas remplir) -->
+                <input type="text" name="_honey" class="devis-honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+
                 <div class="devis-actions">
-                    <button type="submit" class="devis-submit">
-                        Envoyer sur WhatsApp
+                    <button type="submit" class="devis-submit" id="devis-submit">
+                        Envoyer ma demande
                         <span>→</span>
-                    </button>
-                    <button type="button" class="devis-mail" id="devis-mail">
-                        Envoyer par e-mail
                     </button>
                 </div>
 
+                <p class="devis-alt">
+                    Vous préférez WhatsApp ?
+                    <a href="https://wa.me/212660061737" target="_blank" rel="noopener">Écrivez-nous au 06 60 06 17 37</a>
+                </p>
+
             </form>
+
+            <div class="devis-success" id="devis-success" role="status" hidden>
+                <div class="devis-success-icon">✓</div>
+                <h3>Merci, votre demande a bien été envoyée !</h3>
+                <p>Notre équipe vous recontacte très bientôt au numéro indiqué.</p>
+            </div>
 
         </section>
 

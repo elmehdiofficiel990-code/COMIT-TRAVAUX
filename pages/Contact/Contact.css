@@ -1025,3 +1025,80 @@
         justify-content: center;
     }
 }
+
+.devis-honey {
+    position: absolute;
+    left: -9999px;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+}
+
+.devis-submit {
+    background: var(--blue);
+}
+
+.devis-submit:hover {
+    background: var(--blue-hover);
+}
+
+.devis-submit:disabled {
+    opacity: 0.7;
+    cursor: wait;
+}
+
+.devis-alt {
+    margin: 0;
+    font-size: 14px;
+    color: var(--text);
+}
+
+.devis-alt a {
+    color: #1eb457;
+    font-weight: 700;
+}
+
+.devis-success {
+    grid-column: 2;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 56px 36px;
+    text-align: center;
+    box-shadow: 0 24px 60px rgba(6, 43, 77, 0.08);
+}
+
+.devis-success-icon {
+    width: 64px;
+    height: 64px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    background: #e7f8ee;
+    color: #1eb457;
+    display: grid;
+    place-items: center;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.devis-success h3 {
+    margin: 0 0 10px;
+    color: var(--blue-dark);
+    font-size: 24px;
+}
+
+.devis-success p {
+    margin: 0;
+    color: var(--text);
+}
+
+@media (max-width: 900px) {
+    .devis-success {
+        grid-column: auto;
+    }
+}
+
+.devis-form[hidden],
+.devis-success[hidden] {
+    display: none !important;
+}
