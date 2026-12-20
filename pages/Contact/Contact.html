@@ -238,6 +238,89 @@
 
 
         <!-- =====================================================
+             FORMULAIRE DE DEVIS
+        ====================================================== -->
+
+        <section class="devis-section" id="devis">
+
+            <div class="devis-intro">
+
+                <div class="section-label">
+                    <span></span>
+                    <strong>DEMANDE DE DEVIS</strong>
+                </div>
+
+                <h2>Décrivez votre projet, nous vous répondons rapidement</h2>
+
+                <p>
+                    Remplissez ce formulaire : votre demande nous est envoyée
+                    directement sur WhatsApp. Le devis est gratuit et sans engagement.
+                </p>
+
+                <ul class="devis-points">
+                    <li>Réponse rapide de notre équipe</li>
+                    <li>Devis gratuit et sans engagement</li>
+                    <li>Intervention partout au Maroc</li>
+                </ul>
+
+            </div>
+
+            <form class="devis-form" id="devis-form" novalidate>
+
+                <div class="devis-row">
+                    <label>
+                        Nom complet *
+                        <input type="text" name="nom" autocomplete="name" required>
+                    </label>
+                    <label>
+                        Téléphone *
+                        <input type="tel" name="tel" autocomplete="tel" inputmode="tel" required>
+                    </label>
+                </div>
+
+                <div class="devis-row">
+                    <label>
+                        Ville *
+                        <input type="text" name="ville" autocomplete="address-level2" required>
+                    </label>
+                    <label>
+                        Domaine *
+                        <select name="domaine" required>
+                            <option value="">Choisir…</option>
+                            <option>Construction</option>
+                            <option>Plomberie</option>
+                            <option>Climatisation</option>
+                            <option>Électricité</option>
+                            <option>Autre / plusieurs domaines</option>
+                        </select>
+                    </label>
+                </div>
+
+                <label>
+                    Votre projet *
+                    <textarea name="message" rows="5" required placeholder="Type de travaux, surface, délais souhaités…"></textarea>
+                </label>
+
+                <p class="devis-error" id="devis-error" role="alert" hidden>
+                    Merci de remplir tous les champs marqués d’une *.
+                </p>
+
+                <div class="devis-actions">
+                    <button type="submit" class="devis-submit">
+                        Envoyer sur WhatsApp
+                        <span>→</span>
+                    </button>
+                    <button type="button" class="devis-mail" id="devis-mail">
+                        Envoyer par e-mail
+                    </button>
+                </div>
+
+            </form>
+
+        </section>
+
+
+        <!-- =====================================================
              LOCALISATION
         ====================================================== -->
 
@@ -340,7 +423,7 @@
                 </div>
 
                 <a
-                    href="mailto:comittravaux@gmail.com?subject=Demande%20de%20devis"
+                    href="#devis"
                     class="cta-button"
                 >
                     Demander un devis
