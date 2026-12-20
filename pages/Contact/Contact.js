@@ -67,7 +67,7 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 /* =====================================================
-   FORMULAIRE DE DEVIS -> E-MAIL (FormSubmit)
+   FORMULAIRE DE DEVIS -> E-MAIL (Web3Forms)
    Les demandes arrivent sur comittravaux@gmail.com
 ===================================================== */
 
@@ -76,7 +76,8 @@ document.addEventListener("DOMContentLoaded", () => {
     const form = document.getElementById("devis-form");
     if (!form) return;
 
-    const ENDPOINT = "https://formsubmit.co/ajax/comittravaux@gmail.com";
+    const ENDPOINT = "https://api.web3forms.com/submit";
+    const ACCESS_KEY = "bc6f780e-4ec8-4f35-b076-5e8ce1a4f28c"; // clé publique Web3Forms
     const errorBox = document.getElementById("devis-error");
     const submitBtn = document.getElementById("devis-submit");
     const success = document.getElementById("devis-success");
@@ -104,7 +105,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     form.addEventListener("submit", async (e) => {
         e.preventDefault();
-        if (form.elements._honey.value) return;
+        if (form.elements.botcheck.checked) return;
         const d = readForm();
         if (!d) return;
 
@@ -120,18 +121,18 @@ document.addEventListener("DOMContentLoaded", () => {
                 signal: controller.signal,
                 headers: { "Content-Type": "application/json", "Accept": "application/json" },
                 body: JSON.stringify({
+                    access_key: ACCESS_KEY,
+                    subject: "Nouvelle demande de devis - " + d.domaine + " - " + d.nom,
+                    from_name: "Site COMIT TRAVAUX",
                     "Nom": d.nom,
                     "Téléphone": d.tel,
                     "Ville": d.ville,
                     "Domaine": d.domaine,
-                    "Projet": d.message,
-                    _subject: "Nouvelle demande de devis - " + d.domaine + " - " + d.nom,
-                    _template: "table",
-                    _captcha: "false"
+                    "Projet": d.message
                 })
             });
             const out = await res.json().catch(() => ({}));
-            if (!res.ok || String(out.success) !== "true") throw new Error(out.message || "Erreur");
+            if (!res.ok || out.success !== true) throw new Error(out.message || "Erreur");
 
             clearTimeout(timer);
             form.hidden = true;
