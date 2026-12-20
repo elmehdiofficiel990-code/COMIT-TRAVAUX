@@ -78,11 +78,23 @@
 <section class="hero">
 
 
+    <!-- DIAPORAMA DES DOMAINES -->
+    <div class="hero-slides" aria-hidden="true">
+        <div class="hero-slide is-active" style="background-image:url('../../images/hero.jpg')"></div>
+        <div class="hero-slide" data-src="../../images/construction/hero.jpg"></div>
+        <div class="hero-slide" data-src="../../images/plomberie/hero.jpg"></div>
+        <div class="hero-slide" data-src="../../images/climatisation/hero.jpg"></div>
+        <div class="hero-slide" data-src="../../images/electricite/hero.jpg"></div>
+    </div>
+
+
     <div class="hero-overlay"></div>
 
 
     <div class="hero-container">
 
+
+        <div class="hero-main">
 
         <div class="hero-content">
 
@@ -144,26 +156,58 @@
         </div>
 
 
+        <!-- DEVIS RAPIDE -->
+        <aside class="hero-quote">
+
+            <span class="hero-quote-label">DEVIS GRATUIT</span>
+
+            <h2>Un projet ? Rappel rapide</h2>
+
+            <p>Laissez votre numéro, notre équipe vous rappelle.</p>
+
+            <form id="quick-quote" novalidate>
+
+                <input type="text" name="nom" placeholder="Votre nom" autocomplete="name" aria-label="Votre nom" required>
+
+                <input type="tel" name="tel" placeholder="Votre téléphone" autocomplete="tel" inputmode="tel" aria-label="Votre téléphone" required>
+
+                <select name="domaine" aria-label="Domaine" required>
+                    <option value="">Domaine de votre projet</option>
+                    <option>Construction</option>
+                    <option>Plomberie</option>
+                    <option>Climatisation</option>
+                    <option>Électricité</option>
+                    <option>Autre / plusieurs domaines</option>
+                </select>
+
+                <input type="checkbox" name="botcheck" class="hq-honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+                <button type="submit">
+                    Être rappelé
+                    <span>→</span>
+                </button>
+
+                <p class="hq-msg" role="status" hidden></p>
+
+            </form>
+
+        </aside>
+
+        </div>
+
+
         <div class="hero-bottom">
 
 
-            <div class="hero-domains">
+            <div class="hero-domains" role="tablist" aria-label="Nos domaines">
 
-                <span>
-                    CONSTRUCTION
-                </span>
+                <button type="button" data-slide="1">CONSTRUCTION<i></i></button>
 
-                <span>
-                    PLOMBERIE
-                </span>
+                <button type="button" data-slide="2">PLOMBERIE<i></i></button>
 
-                <span>
-                    CLIMATISATION
-                </span>
+                <button type="button" data-slide="3">CLIMATISATION<i></i></button>
 
-                <span>
-                    ÉLECTRICITÉ
-                </span>
+                <button type="button" data-slide="4">ÉLECTRICITÉ<i></i></button>
 
             </div>
 
