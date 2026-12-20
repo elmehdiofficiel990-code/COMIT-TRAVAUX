@@ -111,9 +111,13 @@ document.addEventListener("DOMContentLoaded", () => {
         submitBtn.disabled = true;
         submitBtn.firstChild.textContent = "Envoi en cours… ";
 
+        const controller = new AbortController();
+        const timer = setTimeout(() => controller.abort(), 15000);
+
         try {
             const res = await fetch(ENDPOINT, {
                 method: "POST",
+                signal: controller.signal,
                 headers: { "Content-Type": "application/json", "Accept": "application/json" },
                 body: JSON.stringify({
                     "Nom": d.nom,
@@ -129,11 +133,13 @@ document.addEventListener("DOMContentLoaded", () => {
             const out = await res.json().catch(() => ({}));
             if (!res.ok || String(out.success) !== "true") throw new Error(out.message || "Erreur");
 
+            clearTimeout(timer);
             form.hidden = true;
             success.hidden = false;
             success.scrollIntoView({ behavior: "smooth", block: "center" });
 
         } catch (err) {
+            clearTimeout(timer);
             showError("L’envoi n’a pas fonctionné. Réessayez, ou contactez-nous sur WhatsApp au 06 60 06 17 37.");
             submitBtn.disabled = false;
             submitBtn.firstChild.textContent = "Envoyer ma demande ";
