@@ -39,7 +39,7 @@ main {
     overflow: hidden;
 
     background-image:
-        url("../../images/hero.jpg");
+        url("../../images/hero.webp");
 
     background-size: cover;
 
@@ -853,7 +853,7 @@ main {
     overflow: hidden;
 
     background-image:
-        url("../../images/maroc.jpg");
+        url("../../images/maroc.webp");
 
     background-size: cover;
 

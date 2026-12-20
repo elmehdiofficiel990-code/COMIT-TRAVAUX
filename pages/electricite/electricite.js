@@ -22,10 +22,10 @@ document.addEventListener("DOMContentLoaded", () => {
                 "Réalisation des installations électriques pour bâtiments résidentiels, locaux professionnels et différents projets.",
 
             images: [
-                "../../images/electricite/services/01-installations-electriques/01.jpg",
-                "../../images/electricite/services/01-installations-electriques/02.jpg",
-                "../../images/electricite/services/01-installations-electriques/03.jpg",
-                "../../images/electricite/services/01-installations-electriques/04.jpg"
+                "../../images/electricite/services/01-installations-electriques/01.webp",
+                "../../images/electricite/services/01-installations-electriques/02.webp",
+                "../../images/electricite/services/01-installations-electriques/03.webp",
+                "../../images/electricite/services/01-installations-electriques/04.webp"
             ],
 
             list: [
@@ -47,10 +47,10 @@ document.addEventListener("DOMContentLoaded", () => {
                 "Solutions électriques adaptées aux environnements industriels et aux exigences des équipements et installations.",
 
             images: [
-                "../../images/electricite/services/02-electricite-industrielle/01.jpg",
-                "../../images/electricite/services/02-electricite-industrielle/02.jpg",
-                "../../images/electricite/services/02-electricite-industrielle/03.jpg",
-                "../../images/electricite/services/02-electricite-industrielle/04.jpg"
+                "../../images/electricite/services/02-electricite-industrielle/01.webp",
+                "../../images/electricite/services/02-electricite-industrielle/02.webp",
+                "../../images/electricite/services/02-electricite-industrielle/03.webp",
+                "../../images/electricite/services/02-electricite-industrielle/04.webp"
             ],
 
             list: [
@@ -72,10 +72,10 @@ document.addEventListener("DOMContentLoaded", () => {
                 "Conception, câblage et raccordement de tableaux électriques adaptés aux besoins des installations.",
 
             images: [
-                "../../images/electricite/services/03-tableaux-electriques/01.jpg",
-                "../../images/electricite/services/03-tableaux-electriques/02.jpg",
-                "../../images/electricite/services/03-tableaux-electriques/03.jpg",
-                "../../images/electricite/services/03-tableaux-electriques/04.jpg"
+                "../../images/electricite/services/03-tableaux-electriques/01.webp",
+                "../../images/electricite/services/03-tableaux-electriques/02.webp",
+                "../../images/electricite/services/03-tableaux-electriques/03.webp",
+                "../../images/electricite/services/03-tableaux-electriques/04.webp"
             ],
 
             list: [
@@ -97,10 +97,10 @@ document.addEventListener("DOMContentLoaded", () => {
                 "Réalisation des réseaux de distribution électrique et des systèmes d'alimentation adaptés aux bâtiments.",
 
             images: [
-                "../../images/electricite/services/04-distribution-electrique/01.jpg",
-                "../../images/electricite/services/04-distribution-electrique/02.jpg",
-                "../../images/electricite/services/04-distribution-electrique/03.jpg",
-                "../../images/electricite/services/04-distribution-electrique/04.jpg"
+                "../../images/electricite/services/04-distribution-electrique/01.webp",
+                "../../images/electricite/services/04-distribution-electrique/02.webp",
+                "../../images/electricite/services/04-distribution-electrique/03.webp",
+                "../../images/electricite/services/04-distribution-electrique/04.webp"
             ],
 
             list: [
@@ -122,10 +122,10 @@ document.addEventListener("DOMContentLoaded", () => {
                 "Solutions d'éclairage intérieur et extérieur adaptées aux besoins fonctionnels et esthétiques des bâtiments.",
 
             images: [
-                "../../images/electricite/services/05-eclairage/01.jpg",
-                "../../images/electricite/services/05-eclairage/02.jpg",
-                "../../images/electricite/services/05-eclairage/03.jpg",
-                "../../images/electricite/services/05-eclairage/04.jpg"
+                "../../images/electricite/services/05-eclairage/01.webp",
+                "../../images/electricite/services/05-eclairage/02.webp",
+                "../../images/electricite/services/05-eclairage/03.webp",
+                "../../images/electricite/services/05-eclairage/04.webp"
             ],
 
             list: [
@@ -147,10 +147,10 @@ document.addEventListener("DOMContentLoaded", () => {
                 "Solutions solaires adaptées aux besoins énergétiques des bâtiments et aux projets d'énergie renouvelable.",
 
             images: [
-                "../../images/electricite/services/06-energie-solaire/01.jpg",
-                "../../images/electricite/services/06-energie-solaire/02.jpg",
-                "../../images/electricite/services/06-energie-solaire/03.jpg",
-                "../../images/electricite/services/06-energie-solaire/04.jpg"
+                "../../images/electricite/services/06-energie-solaire/01.webp",
+                "../../images/electricite/services/06-energie-solaire/02.webp",
+                "../../images/electricite/services/06-energie-solaire/03.webp",
+                "../../images/electricite/services/06-energie-solaire/04.webp"
             ],
 
             list: [

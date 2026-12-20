@@ -575,7 +575,7 @@ button {
             rgba(6, 43, 77, 0.92),
             rgba(6, 43, 77, 0.5)
         ),
-        url("images/hero.jpg")
+        url("images/hero.webp")
         center / cover no-repeat;
 }
 

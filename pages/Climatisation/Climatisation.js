@@ -18,7 +18,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 "Installation de systèmes de climatisation adaptés aux besoins des bâtiments résidentiels, professionnels et industriels.",
 
             image:
-                "../../images/climatisation/service-01.jpg",
+                "../../images/climatisation/service-01.webp",
 
             interventions: [
                 "Installation des systèmes de climatisation",
@@ -36,7 +36,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 "Entretien préventif et correctif des équipements afin de garantir leur performance, leur fiabilité et leur durée de fonctionnement.",
 
             image:
-                "../../images/climatisation/service-02.jpg",
+                "../../images/climatisation/service-02.webp",
 
             interventions: [
                 "Diagnostic des équipements",
@@ -54,7 +54,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 "Solutions de ventilation et de traitement de l’air adaptées aux exigences des différents environnements.",
 
             image:
-                "../../images/climatisation/service-03.jpg",
+                "../../images/climatisation/service-03.webp",
 
             interventions: [
                 "Installation des systèmes de ventilation",
@@ -72,7 +72,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 "Solutions de climatisation adaptées aux bureaux, commerces, industries et bâtiments publics.",
 
             image:
-                "../../images/climatisation/service-04.jpg",
+                "../../images/climatisation/service-04.webp",
 
             interventions: [
                 "Étude des besoins",
@@ -90,7 +90,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 "Accompagnement technique et dimensionnement des solutions climatiques en fonction des caractéristiques du projet.",
 
             image:
-                "../../images/climatisation/service-05.jpg",
+                "../../images/climatisation/service-05.webp",
 
             interventions: [
                 "Analyse des besoins",

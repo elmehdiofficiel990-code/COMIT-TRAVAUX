@@ -75,7 +75,7 @@
     inset: 0;
 
     background:
-        url("../../images/construction/hero.jpg")
+        url("../../images/construction/hero.webp")
         center / cover no-repeat;
 }
 
@@ -405,7 +405,7 @@
     inset: 0;
 
     background:
-        url("../../images/construction/presentation.jpg")
+        url("../../images/construction/presentation.webp")
         center / cover no-repeat;
 }
 
@@ -634,7 +634,7 @@
     inset: 0;
 
     background:
-        url("../../images/construction/realisation-4.jpg")
+        url("../../images/construction/realisation-4.webp")
         center / cover no-repeat;
 }
 

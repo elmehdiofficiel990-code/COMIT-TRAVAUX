@@ -85,7 +85,7 @@
     position: absolute;
     inset: 0;
 
-    background-image: url("../../images/climatisation/hero.jpg");
+    background-image: url("../../images/climatisation/hero.webp");
     background-size: cover;
     background-position: center;
 }
@@ -688,7 +688,7 @@
     inset: 0;
 
     background-image:
-        url("../../images/climatisation/hero.jpg");
+        url("../../images/climatisation/hero.webp");
 
     background-size: cover;
     background-position: center;
@@ -819,7 +819,7 @@
     inset: 0;
 
     background-image:
-        url("../../images/climatisation/cta.jpg");
+        url("../../images/climatisation/cta.webp");
 
     background-size: cover;
     background-position: center;

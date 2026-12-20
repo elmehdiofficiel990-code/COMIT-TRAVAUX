@@ -51,7 +51,7 @@
 
     overflow: hidden;
 
-    background-image: url("../../images/contact/hero.jpg");
+    background-image: url("../../images/contact/hero.webp");
     background-size: cover;
     background-position: center;
 }
@@ -454,7 +454,7 @@
 
     overflow: hidden;
 
-    background-image: url("../../images/contact/cta.jpg");
+    background-image: url("../../images/contact/cta.webp");
     background-size: cover;
     background-position: center;
 }
@@ -633,7 +633,7 @@
         align-items: center;
 
         background-image:
-            url("../../images/contact/hero.jpg");
+            url("../../images/contact/hero.webp");
 
         background-size: cover;
 
