@@ -299,7 +299,7 @@ const FOOTER_HTML = `
                 Climatisation
             </a>
 
-            <a href="${ROOT}pages/Électricité/electricite.html">
+            <a href="${ROOT}pages/electricite/electricite.html">
                 Électricité
             </a>
 
