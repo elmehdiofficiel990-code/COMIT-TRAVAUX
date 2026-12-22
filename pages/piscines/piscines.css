@@ -1,0 +1,235 @@
+/* =========================================================
+   PISCINES - COMIT TRAVAUX
+   Le formulaire utilise les styles .devis-* de Contact.css
+   ========================================================= */
+
+.psc-page {
+    padding-top: var(--header-height);
+}
+
+.psc-page h2 {
+    max-width: 760px;
+    font-size: clamp(28px, 3.2vw, 40px);
+    line-height: 1.15;
+    color: var(--blue-dark);
+}
+
+.psc-section {
+    padding: 90px 0;
+}
+
+
+/* HERO */
+
+.psc-hero {
+    background: var(--blue-dark);
+    color: var(--white);
+}
+
+.psc-hero-grid {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    gap: 64px;
+    align-items: center;
+    padding: 72px 0;
+}
+
+.psc-hero h1 {
+    font-size: clamp(38px, 5.2vw, 68px);
+    line-height: 1.05;
+    letter-spacing: -1px;
+}
+
+.psc-hero h1 span {
+    display: block;
+    color: #65adff;
+}
+
+.psc-hero p {
+    max-width: 520px;
+    margin: 24px 0 34px;
+    font-size: 18px;
+    line-height: 1.65;
+    color: #d5e2ef;
+}
+
+.psc-hero-img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 6 / 5;
+    object-fit: cover;
+    border-radius: 14px;
+}
+
+.psc-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 18px 28px;
+    border-radius: var(--radius);
+    background: var(--blue);
+    color: var(--white);
+    font-weight: 700;
+    transition: background var(--transition);
+}
+
+.psc-btn:hover {
+    background: var(--blue-hover);
+}
+
+.psc-btn:focus-visible {
+    outline: 3px solid var(--white);
+    outline-offset: 3px;
+}
+
+
+/* ÉTAPES */
+
+.psc-steps {
+    list-style: none;
+    margin-top: 44px;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 24px;
+}
+
+.psc-step img {
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.psc-step span {
+    display: block;
+    margin-top: 18px;
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--blue);
+}
+
+.psc-step h3 {
+    margin: 4px 0 8px;
+    font-size: 19px;
+    line-height: 1.25;
+    color: var(--blue-dark);
+}
+
+.psc-step p,
+.psc-tech p {
+    line-height: 1.6;
+    color: var(--text);
+}
+
+
+/* LOCAL TECHNIQUE */
+
+.psc-tech {
+    background: var(--light);
+}
+
+.psc-tech-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 64px;
+    align-items: center;
+}
+
+.psc-tech img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1;
+    object-fit: cover;
+    border-radius: 14px;
+}
+
+.psc-tech p {
+    margin-top: 18px;
+    font-size: 17px;
+}
+
+
+/* GALERIE */
+
+.psc-gallery {
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.psc-gallery img {
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.psc-page .devis-section {
+    padding-top: 20px;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    .psc-section {
+        padding: 60px 0;
+    }
+
+    .psc-hero-grid,
+    .psc-tech-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+
+    .psc-hero-grid {
+        padding: 36px 0 44px;
+    }
+
+    .psc-hero p {
+        margin: 18px 0 26px;
+        font-size: 17px;
+    }
+
+    .psc-steps {
+        grid-template-columns: 1fr;
+        gap: 22px;
+        margin-top: 32px;
+    }
+
+    .psc-step {
+        display: grid;
+        grid-template-columns: 112px 1fr;
+        gap: 18px;
+        align-items: center;
+    }
+
+    .psc-step span {
+        margin-top: 0;
+    }
+}
+
+@media (max-width: 600px) {
+    .psc-btn {
+        width: 100%;
+    }
+
+    .psc-gallery {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+
+    .psc-gallery img:first-child {
+        grid-column: 1 / -1;
+        aspect-ratio: 4 / 3;
+    }
+}
+
+
+/* Pas de bouton WhatsApp ici : les clients de la pub passent par le formulaire */
+
+.whatsapp-float {
+    display: none !important;
+}

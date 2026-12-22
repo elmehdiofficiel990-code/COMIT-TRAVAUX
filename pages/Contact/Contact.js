@@ -128,6 +128,8 @@ document.addEventListener("DOMContentLoaded", () => {
                     "Téléphone": d.tel,
                     "Ville": d.ville,
                     "Domaine": d.domaine,
+                    ...(form.elements.type_bien && form.elements.type_bien.value
+                        ? { "Type de projet": form.elements.type_bien.value } : {}),
                     "Projet": d.message
                 })
             });
