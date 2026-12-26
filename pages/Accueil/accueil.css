@@ -517,6 +517,25 @@ main {
 }
 
 
+.illustration-note {
+
+    position: absolute;
+
+    top: 14px;
+    left: 14px;
+
+    padding: 5px 11px;
+
+    border-radius: 6px;
+
+    font-size: 13px;
+
+    color: #ffffff;
+
+    background: rgba(6,43,77,0.82);
+}
+
+
 .expertise-card {
 
     position: absolute;
